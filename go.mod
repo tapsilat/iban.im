@@ -10,7 +10,7 @@ require (
 	github.com/graph-gophers/graphql-go v1.11.2
 	github.com/mununki/gqlmerge v0.2.17
 	golang.org/x/crypto v0.60.0
-	gorm.io/driver/mysql v1.6.0
+	gorm.io/driver/mysql v1.6.1
 	gorm.io/driver/postgres v1.6.3
 	gorm.io/gorm v1.31.2
 )
